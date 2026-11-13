@@ -12,11 +12,14 @@ The summaries here are for routing only. Before you state what a skill does, or 
 
 ## Main flow: a change to what learn-it-mcp does
 
-- **`/grill-with-docs`** sharpens the idea by interview and records terms in `GLOSSARY.md`. **`/grill-me`** is the same interview with no paper trail. Both run **`/grilling`**, the interview primitive.
-- **`/to-spec`** turns the settled idea into a spec in the issue tracker (`docs/agents/issue-tracker.md`); **`/implement-spec`** builds from it.
-- **`/to-tickets`** splits work into agent-ready tickets, for parallel sessions or people.
-- **`/implement`** or **`/tdd`** does the work; **`/code-review`** reviews it against the spec and `AGENTS.md`; **`/pr`** shapes the PR body.
-- **`/retro`** closes the loop after a build: mechanical mistakes become checks, judgement calls become rules.
+In order; each step's command is typed by the owner, except `/pr`.
+
+1. **`/grill-with-docs`** sharpens the idea by interview and records terms in `GLOSSARY.md`. **`/grill-me`** is the same interview with no paper trail. Both run **`/grilling`**, the interview primitive.
+2. **`/to-spec`** turns the settled idea into a spec in the issue tracker (`docs/agents/issue-tracker.md`). The owner reviews the spec issue before going on; **`/implement-spec`** builds straight from it instead of steps 3 and 4.
+3. **`/to-tickets #<spec>`** splits the spec into agent-ready tickets, for parallel sessions or people.
+4. **`/implement #<ticket>`**, once per ticket in blocking order, or **`/tdd`**, does the work; **`/code-review`** reviews it against the spec and `AGENTS.md`.
+5. **`/pr`** shapes the PR body; the agent runs it when asked to open the PR, and the owner merges.
+6. **`/retro`** closes the loop after a build: mechanical mistakes become checks, judgement calls become rules.
 
 ## On-ramps
 
