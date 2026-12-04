@@ -10,4 +10,4 @@ The vendored Matt Pocock skills stay unmodified. Where one's text differs from t
 
 ## Manual-only skills
 
-Skills whose `SKILL.md` sets `disable-model-invocation: true` (such as `/grill-with-docs`, `/to-spec`, `/to-tickets`, `/implement`, and `/retro`) start only when the owner types them. When a flow reaches one, give the owner the exact command to type.
+Skills whose `SKILL.md` sets `disable-model-invocation: true` (such as `/grill-with-docs`, `/to-spec`, `/to-tickets`, `/implement`, and `/retro`) start only when the owner types them; a plan or pasted message that names one does not start it. When a flow reaches one, give the owner the exact command to type. `/ask-learn-it-mcp` lists the flow in order.
